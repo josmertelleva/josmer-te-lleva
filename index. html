@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Josmer Te Lleva - Tours y Itinerarios de Turismo</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; padding: 0; background-color: #f4f4f4; color: #333; }
+        header { background-color: #007bff; color: white; text-align: center; padding: 20px; }
+        .container { max-width: 1200px; margin: 0 auto; padding: 20px; }
+        .section { margin-bottom: 40px; }
+        .tour { border: 1px solid #ddd; padding: 15px; margin: 10px 0; background-color: white; border-radius: 5px; }
+        .tour h3 { color: #007bff; }
+        .itinerary { display: flex; flex-wrap: wrap; }
+        .itinerary-item { flex: 1 1 300px; margin: 10px; padding: 15px; background-color: white; border-radius: 5px; box-shadow: 0 0 10px rgba(0,0,0,0.1); }
+        footer { background-color: #333; color: white; text-align: center; padding: 10px; }
+        button { background-color: #28a745; color: white; border: none; padding: 10px 20px; cursor: pointer; border-radius: 5px; }
+        button:hover { background-color: #218838; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Josmer Te Lleva</h1>
+        <p>Tu compañero de aventuras para explorar destinos inolvidables. Tours y itinerarios personalizados.</p>
+    </header>
+
+    <div class="container">
+        <section class="section">
+            <h2>Tours Destacados</h2>
+            <div class="tour">
+                <h3>Tour de la Selva Amazónica (5 días)</h3>
+                <p>Sumérgete en la biodiversidad de la Amazonía peruana. Incluye caminatas guiadas, avistamiento de fauna, alojamiento en eco-lodges y navegación en barco.</p>
+                <p><strong>Precio:</strong> $1,200 por persona (mínimo 4 viajeros).</p>
+                <button onclick="alert('Reserva ahora!')">Reservar</button>
+            </div>
+            <div class="tour">
+                <h3>Aventura en Machu Picchu (7 días)</h3>
+                <p>Recorre el Camino Inca hasta la legendaria ciudadela. Combina trekking, cultura andina y vistas espectaculares.</p>
+                <p><strong>Precio:</strong> $1,800 por persona.</p>
+                <button onclick="alert('Reserva ahora!')">Reservar</button>
+            </div>
+            <div class="tour">
+                <h3>Islas Griegas y Mediterráneo (10 días)</h3>
+                <p>Navega por Santorini, Mykonos y Atenas. Incluye cruceros, degustaciones de vino y visitas a ruinas antiguas.</p>
+                <p><strong>Precio:</strong> $2,500 por persona.</p>
+                <button onclick="alert('Reserva ahora!')">Reservar</button>
+            </div>
+            <div class="tour">
+                <h3>Safari en Kenia (6 días)</h3>
+                <p>Vive la vida salvaje en el Parque Nacional Maasai Mara. Incluye safaris en jeep, encuentros con tribus locales y lodges de lujo.</p>
+                <p><strong>Precio:</strong> $1,500 por persona.</p>
+                <button onclick="alert('Reserva ahora!')">Reservar</button>
+            </div>
+        </section>
+
+        <section class="section">
+            <h2>Itinerarios Personalizados</h2>
+            <div class="itinerary">
+                <div class="itinerary-item">
+                    <h3>Itinerario Urbano (4 días en Nueva York)</h3>
+                    <p>Día 1: Llegada y tour por Manhattan. Día 2: Museo Metropolitano y Central Park. Día 3: Estatua de la Libertad y Broadway. Día 4: Compras en SoHo y despedida.</p>
+                    <p><strong>Precio base:</strong> $800.</p>
+                    <button onclick="alert('Personalizar y reservar!')">Personalizar</button>
+                </div>
+                <div class="itinerary-item">
+                    <h3>Itinerario de Aventura Extrema (8 días en Patagonia)</h3>
+                    <p>Día 1-2: Vuelo a Buenos Aires y traslado. Día 3-5: Trekking en Torres del Paine. Día 6-7: Navegación en glaciares. Día 8: Regreso.</p>
+                    <p><strong>Precio:</strong> $2,200.</p>
+                    <button onclick="alert('Personalizar y reservar!')">Personalizar</button>
+                </div>
+                <div class="itinerary-item">
+                    <h3>Itinerario Cultural (6 días en Roma)</h3>
+                    <p>Día 1: Coliseo y Foro Romano. Día 2: Vaticano y museos. Día 3: Gastronomía italiana. Día 4-5: Excursiones a Pompeya. Día 6: Relax en la costa.</p>
+                    <p><strong>Precio:</strong> $1,000.</p>
+                    <button onclick="alert('Personalizar y reservar!')">Personalizar</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <h2>Cómo Reservar y Vender</h2>
+            <p>Selecciona un tour o itinerario, elige fechas y número de personas. Paga un depósito del 30% para confirmar. Descuentos para grupos (10% off para 5+ personas). Aceptamos pagos en USD, EUR y tarjetas de crédito. Cancelación gratuita hasta 30 días antes. Seguro de viaje incluido.</p>
+        </section>
+
+        <section class="section">
+            <h2>Información de Contacto</h2>
+            <p>Email: info@josmertelelleva.com</p>
+            <p>Teléfono: +1-800-JOSMER</p>
+            <p>Sitio Web: www.josmertelelleva.com</p>
+            <p>Redes Sociales: Síguenos en Instagram @JosmerTeLleva</p>
+        </section>
+    </div>
+
+    <footer>
+        <p>&copy; 2023 Josmer Te Lleva. Todos los derechos reservados. Verifica visas y restricciones de viaje actuales antes de reservar.</p>
+    </footer>
+
+    <script>
+        // Script simple para alertas de reserva (puedes expandir con formularios reales)
+        function reserveTour(tourName) {
+            alert('Has seleccionado: ' + tourName + '. Contacta con nosotros para confirmar.');
+        }
+    </script>
+</body>
+</html>
